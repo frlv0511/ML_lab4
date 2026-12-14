@@ -1,0 +1,106 @@
+{
+ "T1|KNN": {
+  "n_neighbors": 1,
+  "weights": "uniform"
+ },
+ "T1|SVM": {
+  "C": 1,
+  "gamma": 0.00010764803300844505
+ },
+ "T1|DT": {
+  "max_depth": 3,
+  "min_samples_leaf": 1
+ },
+ "T1|RF": {
+  "max_depth": 10,
+  "min_samples_leaf": 3,
+  "n_estimators": 300
+ },
+ "T1|Bagging": {
+  "max_samples": 0.6,
+  "n_estimators": 60
+ },
+ "T1|GradBoost": {
+  "learning_rate": 0.15,
+  "max_depth": 3,
+  "n_estimators": 100
+ },
+ "T2|KNN": {
+  "n_neighbors": 15,
+  "weights": "distance"
+ },
+ "T2|SVM": {
+  "C": 3,
+  "gamma": 0.00035974589991383255
+ },
+ "T2|DT": {
+  "max_depth": 3,
+  "min_samples_leaf": 1
+ },
+ "T2|RF": {
+  "max_depth": null,
+  "min_samples_leaf": 3,
+  "n_estimators": 300
+ },
+ "T2|Bagging": {
+  "max_samples": 0.6,
+  "n_estimators": 100
+ },
+ "T2|GradBoost": {
+  "learning_rate": 0.05,
+  "max_depth": 6,
+  "n_estimators": 300
+ },
+ "T3|KNN": {
+  "n_neighbors": 15,
+  "weights": "distance"
+ },
+ "T3|SVM": {
+  "C": 3,
+  "gamma": 0.00035974589991383255
+ },
+ "T3|DT": {
+  "max_depth": 3,
+  "min_samples_leaf": 1
+ },
+ "T3|RF": {
+  "max_depth": null,
+  "min_samples_leaf": 3,
+  "n_estimators": 300
+ },
+ "T3|Bagging": {
+  "max_samples": 0.3,
+  "n_estimators": 100
+ },
+ "T3|GradBoost": {
+  "learning_rate": 0.05,
+  "max_depth": 6,
+  "n_estimators": 300
+ },
+ "T4|KNN": {
+  "n_neighbors": 3,
+  "weights": "uniform"
+ },
+ "T4|SVM": {
+  "C": 3,
+  "gamma": 0.0003524750063661486
+ },
+ "T4|DT": {
+  "max_depth": 5,
+  "min_samples_leaf": 1
+ },
+ "T4|RF": {
+  "max_depth": null,
+  "min_samples_leaf": 1,
+  "n_estimators": 300
+ },
+ "T4|Bagging": {
+  "max_samples": 0.6,
+  "n_estimators": 100
+ },
+ "T4|GradBoost": {
+  "learning_rate": 0.15,
+  "max_depth": 3,
+  "n_estimators": 300
+ }
+}

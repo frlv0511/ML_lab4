@@ -1,0 +1,58 @@
+[     1s] CIFAR-100: (50000, 3, 32, 32) (10000, 3, 32, 32)
+[     1s] T1 train (50000, 3, 32, 32) test (10000, 3, 32, 32) y (50000,) доля позитивов 0.05
+[     1s] T2 train (1500, 3, 32, 32) test (300, 3, 32, 32) y (1500,)  
+[     1s] T3 train (1500, 3, 32, 32) test (300, 3, 32, 32) y (1500, 3)  
+[     1s] T4 train (1500, 3, 32, 32) test (300, 3, 32, 32) y (1500, 6)  
+[    10s] T1: PCA 100 комп., доля дисперсии 0.907, gamma_scale=3.59e-04
+[    15s] T1 KNN       acc=0.9350 bal=0.7299 cv=0.6592 4s {'n_neighbors': 1, 'weights': 'uniform'}
+[    84s] T1 SVM       acc=0.8925 bal=0.8582 cv=0.7919 56s {'C': 1, 'gamma': 0.00010764803300844505}
+[    90s] T1 DT        acc=0.8343 bal=0.7119 cv=0.7135 6s {'max_depth': 3, 'min_samples_leaf': 1}
+[   150s] T1 RF        acc=0.9479 bal=0.7888 cv=0.7014 60s {'max_depth': 10, 'min_samples_leaf': 3, 'n_estimators': 300}
+[   245s] T1 Bagging   acc=0.9594 bal=0.6186 cv=0.5614 95s {'max_samples': 0.6, 'n_estimators': 60}
+[   256s] T1 GradBoost acc=0.8877 bal=0.8424 cv=0.7828 10s {'learning_rate': 0.15, 'max_depth': 3, 'n_estimators': 100}
+[   274s] T1 CNN-1 параметров=14849 лучшая эпоха=9/12 acc=0.9037 bal=0.8783 16s
+[   357s] T1 CNN-2 параметров=30177 лучшая эпоха=10/12 acc=0.9252 bal=0.8934 82s
+[   488s] T1 CNN-3 параметров=89473 лучшая эпоха=12/12 acc=0.9496 bal=0.9375 130s
+[   488s] T2: PCA 100 комп., доля дисперсии 0.905, gamma_scale=3.60e-04
+[   489s] T2 KNN       acc=0.6233 cv=0.6087 0s {'n_neighbors': 15, 'weights': 'distance'}
+[   492s] T2 SVM       acc=0.6733 cv=0.6800 3s {'C': 3, 'gamma': 0.00035974589991383255}
+[   494s] T2 DT        acc=0.5167 cv=0.5487 2s {'max_depth': 3, 'min_samples_leaf': 1}
+[   523s] T2 RF        acc=0.6433 cv=0.6660 29s {'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}
+[   540s] T2 Bagging   acc=0.6167 cv=0.6247 17s {'max_samples': 0.6, 'n_estimators': 100}
+[   622s] T2 GradBoost acc=0.6567 cv=0.6533 82s {'learning_rate': 0.05, 'max_depth': 6, 'n_estimators': 300}
+[   624s] T2 CNN-1 параметров=43651 лучшая эпоха=21/40 acc=0.6900 2s
+[   632s] T2 CNN-2 параметров=80355 лучшая эпоха=8/40 acc=0.6967 8s
+[   646s] T2 CNN-3 параметров=89603 лучшая эпоха=33/40 acc=0.7900 13s
+[   646s] T3: PCA 100 комп., доля дисперсии 0.905, gamma_scale=3.60e-04
+[   646s] T3 KNN       acc=0.6233 cv=0.6087 0s {'n_neighbors': 15, 'weights': 'distance'}
+[   653s] T3 SVM       acc=0.6767 cv=0.6900 7s {'C': 3, 'gamma': 0.00035974589991383255}
+[   655s] T3 DT        acc=0.5167 cv=0.5487 2s {'max_depth': 3, 'min_samples_leaf': 1}
+[   700s] T3 RF        acc=0.6433 cv=0.6653 45s {'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 300}
+[   759s] T3 Bagging   acc=0.6167 cv=0.6447 58s {'max_samples': 0.3, 'n_estimators': 100}
+[   833s] T3 GradBoost acc=0.6733 cv=0.6693 74s {'learning_rate': 0.05, 'max_depth': 6, 'n_estimators': 300}
+[   835s] T3 CNN-1 параметров=43651 лучшая эпоха=21/40 acc=0.6900 2s
+[   843s] T3 CNN-2 параметров=80355 лучшая эпоха=8/40 acc=0.6967 8s
+[   857s] T3 CNN-3 параметров=89603 лучшая эпоха=33/40 acc=0.7900 13s
+[   857s] T4: PCA 100 комп., доля дисперсии 0.924, gamma_scale=3.52e-04
+[   857s] T4 KNN       acc=0.8333 cv=0.8607 0s {'n_neighbors': 3, 'weights': 'uniform'}
+[   864s] T4 SVM       acc=0.8900 cv=0.8933 7s {'C': 3, 'gamma': 0.0003524750063661486}
+[   867s] T4 DT        acc=0.7900 cv=0.7973 2s {'max_depth': 5, 'min_samples_leaf': 1}
+[   903s] T4 RF        acc=0.7633 cv=0.7980 36s {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}
+[  1009s] T4 Bagging   acc=0.7400 cv=0.7800 106s {'max_samples': 0.6, 'n_estimators': 100}
+[  1115s] T4 GradBoost acc=0.8467 cv=0.8620 106s {'learning_rate': 0.15, 'max_depth': 3, 'n_estimators': 300}
+[  1117s] T4 CNN-1 параметров=86854 лучшая эпоха=15/40 acc=0.8733 2s
+[  1125s] T4 CNN-2 параметров=155622 лучшая эпоха=8/40 acc=0.8967 8s
+[  1138s] T4 CNN-3 параметров=89798 лучшая эпоха=33/40 acc=0.9500 13s
+[  1142s] Accuracy по задачам:
+task           T1      T2      T3      T4
+method                                   
+KNN        0.9350  0.6233  0.6233  0.8333
+SVM        0.8925  0.6733  0.6767  0.8900
+DT         0.8343  0.5167  0.5167  0.7900
+RF         0.9479  0.6433  0.6433  0.7633
+Bagging    0.9594  0.6167  0.6167  0.7400
+GradBoost  0.8877  0.6567  0.6733  0.8467
+CNN-1      0.9037  0.6900  0.6900  0.8733
+CNN-2      0.9252  0.6967  0.6967  0.8967
+CNN-3      0.9496  0.7900  0.7900  0.9500
+[  1142s] Готово
